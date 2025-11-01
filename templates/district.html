@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>District: {{ district }}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <a href="/">← Back</a>
+  <h1>District: {{ district }}</h1>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Month/Year</th><th>Workers</th><th>Persondays</th><th>Households</th><th>Wages (lakh)</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for r in rows %}
+      <tr>
+        <td>{{ r.year_month }}</td>
+        <td>{{ r.workers }}</td>
+        <td>{{ r.persondays }}</td>
+        <td>{{ r.households }}</td>
+        <td>{{ r.wages_lakhs }}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</body>
+</html>

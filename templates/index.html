@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title data-en="MGNREGA Dashboard" data-hi="मनरेगा डैशबोर्ड">MGNREGA Dashboard</title>
+  <link rel="stylesheet" href="/static/css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1 data-en="MGNREGA Dashboard" data-hi="मनरेगा डैशबोर्ड">MGNREGA Dashboard</h1>
+      <small data-en="Empowering Rural Voices" data-hi="ग्रामीण आवाज़ों को सशक्त बनाना"></small>
+    </div>
+
+    <div class="controls">
+      <label class="select-label" data-en="Select District:" data-hi="जिला चुनें:">Select District:</label>
+      <select id="districtSelect"></select>
+      
+      <button class="btn btn-primary" id="viewDistrictBtn" data-en="View Data" data-hi="डेटा देखें">View Data</button>
+      <button class="btn btn-outline" id="detectBtn" data-en="Detect My Location" data-hi="मेरा स्थान पहचानें">Detect My Location</button>
+      <button class="btn btn-outline" id="langBtn">हिंदी / EN</button>
+      <button class="btn btn-primary" id="voiceBtn" data-en="🔊 Voice On" data-hi="🔊 आवाज़ चालू">🔊 Voice On</button>
+    </div>
+
+    <div class="card">
+      <canvas id="districtChart"></canvas>
+    </div>
+
+    <div class="card" id="tableContainer"></div>
+  </div>
+
+  <script src="/static/js/lang.js"></script>
+  <script src="/static/js/main.js"></script>
+
+   <!-- <p style="font-size: 14px; color: #888; text-align: center;">
+  Note: Data for November and December is not yet available from the official API.
+</p>  -->
+  
+   
+   <p style="font-size: 14px; color: #888; text-align: center;">
+    नोट: नवंबर और दिसंबर के लिए डेटा अभी आधिकारिक API में उपलब्ध नहीं है।
+  </p>
+  
+  
+
+ 
+</body>
+</html>
