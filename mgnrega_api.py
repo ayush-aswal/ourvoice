@@ -2,6 +2,7 @@ import requests
 import sqlite3
 import json
 
+
 # === Use your API URL and key
 API_URL = "https://api.data.gov.in/resource/ee03643a-ee4c-48c2-ac30-9f2ff26ab722"
 API_KEY = "579b464db66ec23bdd000001b62094bce61b4a2978dc3af88b730ed0"
